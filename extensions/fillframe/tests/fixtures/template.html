@@ -1,0 +1,69 @@
+<div class="letter" style="font-family:Georgia,serif; color:#1a1a1a; line-height:1.5">
+  <h1 style="font-size:20pt; text-align:center; margin-bottom:4pt">ENGAGEMENT LETTER</h1>
+  <p class="subtitle" style="text-align:center; font-style:italic; margin-top:0">Prepared by Halloran &amp; Vance LLP</p>
+
+  <p class="dateline" style="margin-top:18pt">Dated: {engagement_date}</p>
+
+  <table class="parties" border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%">
+    <tbody>
+      <tr>
+        <td style="width:30%; background-color:#f2f2f2"><strong>Client</strong></td>
+        <td>{{client_name}}</td>
+      </tr>
+      <tr>
+        <td style="background-color:#f2f2f2"><strong>Client address</strong></td>
+        <td>{{client_address}}</td>
+      </tr>
+      <tr>
+        <td style="background-color:#f2f2f2"><strong>Matter reference</strong></td>
+        <td>[[matter_ref]]</td>
+      </tr>
+      <tr>
+        <td style="background-color:#f2f2f2"><strong>Practice area</strong></td>
+        <td>&lt;&lt;practice_area&gt;&gt;</td>
+      </tr>
+      <tr>
+        <td style="background-color:#f2f2f2"><strong>Responsible attorney</strong></td>
+        <td>[ATTORNEY_NAME]</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 style="font-size:13pt; margin-top:18pt">1. Scope of engagement</h2>
+  <p>We are pleased to represent {{client_name}} in connection with the matter referenced
+  above. This letter sets out the terms on which Halloran &amp; Vance LLP will act.</p>
+
+  <h2 style="font-size:13pt">2. Fees</h2>
+  <p>Our services will be billed at {{fee_rate}} per hour, exclusive of disbursements
+  and applicable taxes.</p>
+
+  [IF retainer_amount]
+  <p class="retainer" style="background-color:#fff8e1; padding:8pt; border-left:3pt solid #e0a800">
+    An initial retainer of {{retainer_amount}} is payable on execution of this letter.
+    The retainer will be held in our client trust account and applied against invoices as
+    they are rendered.
+  </p>
+  [END IF]
+
+  <h2 style="font-size:13pt">3. Governing law</h2>
+  <p class="law">{{#if governing_law}}This engagement is governed by the laws of {{governing_law}},
+  and the parties submit to the exclusive jurisdiction of its courts.{{else}}The governing law of
+  this engagement has not yet been agreed and will be confirmed by separate written
+  addendum before work commences.{{/if}}</p>
+
+  <h2 style="font-size:13pt">4. Acceptance</h2>
+  <p>Please confirm your agreement by signing and returning a copy of this letter.</p>
+
+  <table class="signature" cellpadding="4" cellspacing="0" style="width:100%; margin-top:24pt">
+    <tbody>
+      <tr>
+        <td style="width:50%">Signed for the Client</td>
+        <td style="width:50%">Date</td>
+      </tr>
+      <tr>
+        <td style="border-top:1pt solid #333">{{client_name}}</td>
+        <td style="border-top:1pt solid #333">____________</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

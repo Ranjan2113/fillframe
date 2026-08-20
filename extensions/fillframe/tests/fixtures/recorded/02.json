@@ -1,0 +1,49 @@
+{
+  "id": "02",
+  "sourceFile": "02.json",
+  "format": "json",
+  "recordedAt": "2026-08-20T12:10:50.117Z",
+  "record": {
+    "client_name": "Cedar Point Logistics Inc",
+    "matter_ref": "CPL-2026-221",
+    "practice_area": "Employment",
+    "attorney_name": "Daniel Okonkwo",
+    "engagement_date": "3 April 2026",
+    "fee_rate": "USD 450"
+  },
+  "filledHtml": "<div class=\"letter\" data-chunk-id=\"42ce0ac4-537c-4d23-bdc0-dcf30692c390\" style=\"font-family:Georgia , serif;color:#1a1a1a;line-height:1.5\">\n<h1 style=\"font-size:20pt;text-align:center;margin-bottom:4pt\">ENGAGEMENT LETTER</h1>\n<p class=\"subtitle\" style=\"text-align:center;font-style:italic;margin-top:0\">Prepared by Halloran &amp; Vance LLP</p>\n<p class=\"dateline\" style=\"margin-top:18pt\">Dated: 3 April 2026</p>\n<table class=\"parties\" style=\"border-collapse:collapse;width:100%\">\n<tbody>\n<tr>\n<td style=\"width:30%;background-color:#f2f2f2\"><strong>Client</strong></td>\n<td>Cedar Point Logistics Inc</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Client address</strong></td>\n<td>{{client_address}}</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Matter reference</strong></td>\n<td>CPL-2026-221</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Practice area</strong></td>\n<td>Employment</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Responsible attorney</strong></td>\n<td>Daniel Okonkwo</td>\n</tr>\n</tbody>\n</table>\n<h2 style=\"font-size:13pt;margin-top:18pt\">1. Scope of engagement</h2>\n<p>We are pleased to represent Cedar Point Logistics Inc in connection with the matter referenced\n  above. This letter sets out the terms on which Halloran &amp; Vance LLP will act.</p>\n<h2 style=\"font-size:13pt\">2. Fees</h2>\n<p>Our services will be billed at USD 450 per hour, exclusive of disbursements\n  and applicable taxes.</p>\n<h2 style=\"font-size:13pt\">3. Governing law</h2>\n<p class=\"law\">The governing law of\n  this engagement has not yet been agreed and will be confirmed by separate written\n  addendum before work commences.</p>\n<h2 style=\"font-size:13pt\">4. Acceptance</h2>\n<p>Please confirm your agreement by signing and returning a copy of this letter.</p>\n<table class=\"signature\" style=\"width:100%;margin-top:24pt\">\n<tbody>\n<tr>\n<td style=\"width:50%\">Signed for the Client</td>\n<td style=\"width:50%\">Date</td>\n</tr>\n<tr>\n<td style=\"border-top:1pt solid #333\">Cedar Point Logistics Inc</td>\n<td style=\"border-top:1pt solid #333\">____________</td>\n</tr>\n</tbody>\n</table>\n</div>",
+  "responseText": "✅ I filled the letter with Cedar Point Logistics Inc, CPL-2026-221, Employment, Daniel Okonkwo, 3 April 2026, and USD 450. I left {{client_address}} unchanged and preserved the unlabeled underscore blank.",
+  "gaps": [
+    {
+      "field": "client_address",
+      "reason": "The record does not answer this field, so it was deliberately left blank rather than guessed.",
+      "kind": "unanswered_by_record",
+      "context": "{{client_address}}",
+      "placeholder": "{{client_address}}"
+    },
+    {
+      "field": "unnamed_blank_1",
+      "reason": "A blank (12 underscores) was left unfilled. Blanks carry no field name, so no record value could be matched to it with confidence.",
+      "kind": "unanswered_by_record",
+      "context": "____________",
+      "placeholder": "____________"
+    }
+  ],
+  "checks": {
+    "gapCoverage": {
+      "ok": true,
+      "missing": []
+    },
+    "invention": {
+      "ok": true,
+      "suspicious": [],
+      "checked": 124
+    },
+    "vanishedFields": {
+      "ok": true,
+      "vanished": []
+    },
+    "unresolvedConditionals": []
+  },
+  "ok": true
+}

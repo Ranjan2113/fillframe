@@ -1,0 +1,45 @@
+{
+  "id": "05",
+  "sourceFile": "05.csv",
+  "format": "csv",
+  "recordedAt": "2026-08-20T12:17:10.055Z",
+  "record": {
+    "client_name": "Kestrel Capital Partners LLP",
+    "client_address": "8 Finsbury Circus, London EC2M 7EA",
+    "matter_ref": "KCP-2026-102",
+    "practice_area": "Financial services",
+    "attorney_name": "Owen Adeyemi",
+    "engagement_date": "2 June 2026",
+    "fee_rate": "GBP 610",
+    "retainer_amount": "GBP 25,000",
+    "governing_law": "England and Wales"
+  },
+  "filledHtml": "<div class=\"letter\" data-chunk-id=\"b6d153e9-83bd-4bce-892b-7f6dbcd12691\" style=\"font-family:Georgia , serif;color:#1a1a1a;line-height:1.5\">\n<h1 style=\"font-size:20pt;text-align:center;margin-bottom:4pt\">ENGAGEMENT LETTER</h1>\n<p class=\"subtitle\" style=\"text-align:center;font-style:italic;margin-top:0\">Prepared by Halloran &amp; Vance LLP</p>\n<p class=\"dateline\" style=\"margin-top:18pt\">Dated: 2 June 2026</p>\n<table class=\"parties\" style=\"border-collapse:collapse;width:100%\">\n<tbody>\n<tr>\n<td style=\"width:30%;background-color:#f2f2f2\"><strong>Client</strong></td>\n<td>Kestrel Capital Partners LLP</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Client address</strong></td>\n<td>8 Finsbury Circus, London EC2M 7EA</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Matter reference</strong></td>\n<td>KCP-2026-102</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Practice area</strong></td>\n<td>Financial services</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Responsible attorney</strong></td>\n<td>Owen Adeyemi</td>\n</tr>\n</tbody>\n</table>\n<h2 style=\"font-size:13pt;margin-top:18pt\">1. Scope of engagement</h2>\n<p>We are pleased to represent Kestrel Capital Partners LLP in connection with the matter referenced\n  above. This letter sets out the terms on which Halloran &amp; Vance LLP will act.</p>\n<h2 style=\"font-size:13pt\">2. Fees</h2>\n<p>Our services will be billed at GBP 610 per hour, exclusive of disbursements\n  and applicable taxes.</p>\n<p class=\"retainer\" style=\"background-color:#fff8e1;padding:8pt;border-left:3pt solid #e0a800\">\n    An initial retainer of GBP 25,000 is payable on execution of this letter.\n    The retainer will be held in our client trust account and applied against invoices as\n    they are rendered.\n  </p>\n<h2 style=\"font-size:13pt\">3. Governing law</h2>\n<p class=\"law\">This engagement is governed by the laws of England and Wales, and the parties submit to the exclusive jurisdiction of its courts.</p>\n<h2 style=\"font-size:13pt\">4. Acceptance</h2>\n<p>Please confirm your agreement by signing and returning a copy of this letter.</p>\n<table class=\"signature\" style=\"width:100%;margin-top:24pt\">\n<tbody>\n<tr>\n<td style=\"width:50%\">Signed for the Client</td>\n<td style=\"width:50%\">Date</td>\n</tr>\n<tr>\n<td style=\"border-top:1pt solid #333\">Kestrel Capital Partners LLP</td>\n<td style=\"border-top:1pt solid #333\">____________</td>\n</tr>\n</tbody>\n</table>\n</div>",
+  "responseText": "✅ I replaced the placeholders with Kestrel Capital Partners LLP, 8 Finsbury Circus, London EC2M 7EA, KCP-2026-102, Financial services, Owen Adeyemi, 2 June 2026, GBP 610, GBP 25,000, and England and Wales. I left the underscore signature blank unchanged because the record did not provide a matching value.",
+  "gaps": [
+    {
+      "field": "unnamed_blank_1",
+      "reason": "A blank (12 underscores) was left unfilled. Blanks carry no field name, so no record value could be matched to it with confidence.",
+      "kind": "unanswered_by_record",
+      "context": "____________",
+      "placeholder": "____________"
+    }
+  ],
+  "checks": {
+    "gapCoverage": {
+      "ok": true,
+      "missing": []
+    },
+    "invention": {
+      "ok": true,
+      "suspicious": [],
+      "checked": 159
+    },
+    "vanishedFields": {
+      "ok": true,
+      "vanished": []
+    },
+    "unresolvedConditionals": []
+  },
+  "ok": true
+}

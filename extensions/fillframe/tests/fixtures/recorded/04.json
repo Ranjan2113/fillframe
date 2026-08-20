@@ -1,0 +1,50 @@
+{
+  "id": "04",
+  "sourceFile": "04.json",
+  "format": "json",
+  "recordedAt": "2026-08-20T12:14:56.179Z",
+  "record": {
+    "client_name": "Marisol Ferrer",
+    "client_address": "1290 Ocean Drive, Apt 7B, Miami FL 33139",
+    "matter_ref": "MF-2026-055",
+    "attorney_name": "Grace Lindqvist",
+    "engagement_date": "18 May 2026",
+    "fee_rate": "USD 375",
+    "retainer_amount": "USD 5,000"
+  },
+  "filledHtml": "<div class=\"letter\" data-chunk-id=\"f5d05f79-b80e-499b-b941-183b3ebb1552\" style=\"font-family:Georgia , serif;color:#1a1a1a;line-height:1.5\">\n<h1 style=\"font-size:20pt;text-align:center;margin-bottom:4pt\">ENGAGEMENT LETTER</h1>\n<p class=\"subtitle\" style=\"text-align:center;font-style:italic;margin-top:0\">Prepared by Halloran &amp; Vance LLP</p>\n<p class=\"dateline\" style=\"margin-top:18pt\">Dated: 18 May 2026</p>\n<table class=\"parties\" style=\"border-collapse:collapse;width:100%\">\n<tbody>\n<tr>\n<td style=\"width:30%;background-color:#f2f2f2\"><strong>Client</strong></td>\n<td>Marisol Ferrer</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Client address</strong></td>\n<td>1290 Ocean Drive, Apt 7B, Miami FL 33139</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Matter reference</strong></td>\n<td>MF-2026-055</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Practice area</strong></td>\n<td>&lt;&lt;practice_area&gt;&gt;</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Responsible attorney</strong></td>\n<td>Grace Lindqvist</td>\n</tr>\n</tbody>\n</table>\n<h2 style=\"font-size:13pt;margin-top:18pt\">1. Scope of engagement</h2>\n<p>We are pleased to represent Marisol Ferrer in connection with the matter referenced\n  above. This letter sets out the terms on which Halloran &amp; Vance LLP will act.</p>\n<h2 style=\"font-size:13pt\">2. Fees</h2>\n<p>Our services will be billed at USD 375 per hour, exclusive of disbursements\n  and applicable taxes.</p>\n<p class=\"retainer\" style=\"background-color:#fff8e1;padding:8pt;border-left:3pt solid #e0a800\">\n    An initial retainer of USD 5,000 is payable on execution of this letter.\n    The retainer will be held in our client trust account and applied against invoices as\n    they are rendered.\n  </p>\n<h2 style=\"font-size:13pt\">3. Governing law</h2>\n<p class=\"law\">The governing law of\n  this engagement has not yet been agreed and will be confirmed by separate written\n  addendum before work commences.</p>\n<h2 style=\"font-size:13pt\">4. Acceptance</h2>\n<p>Please confirm your agreement by signing and returning a copy of this letter.</p>\n<table class=\"signature\" style=\"width:100%;margin-top:24pt\">\n<tbody>\n<tr>\n<td style=\"width:50%\">Signed for the Client</td>\n<td style=\"width:50%\">Date</td>\n</tr>\n<tr>\n<td style=\"border-top:1pt solid #333\">Marisol Ferrer</td>\n<td style=\"border-top:1pt solid #333\">____________</td>\n</tr>\n</tbody>\n</table>\n</div>",
+  "responseText": "✅ I updated the engagement letter with Marisol Ferrer, 1290 Ocean Drive, Apt 7B, Miami FL 33139, MF-2026-055, Grace Lindqvist, 18 May 2026, USD 375, and USD 5,000. I left <<practice_area>> unchanged, and the governing-law conditional resolved to its false branch.",
+  "gaps": [
+    {
+      "field": "practice_area",
+      "reason": "The record does not answer this field, so it was deliberately left blank rather than guessed.",
+      "kind": "unanswered_by_record",
+      "context": "<<practice_area>>",
+      "placeholder": "<<practice_area>>"
+    },
+    {
+      "field": "unnamed_blank_1",
+      "reason": "A blank (12 underscores) was left unfilled. Blanks carry no field name, so no record value could be matched to it with confidence.",
+      "kind": "unanswered_by_record",
+      "context": "____________",
+      "placeholder": "____________"
+    }
+  ],
+  "checks": {
+    "gapCoverage": {
+      "ok": true,
+      "missing": []
+    },
+    "invention": {
+      "ok": true,
+      "suspicious": [],
+      "checked": 157
+    },
+    "vanishedFields": {
+      "ok": true,
+      "vanished": []
+    },
+    "unresolvedConditionals": []
+  },
+  "ok": true
+}

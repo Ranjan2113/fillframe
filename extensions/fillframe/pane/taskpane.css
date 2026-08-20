@@ -1,0 +1,357 @@
+/* FillFrame task pane.
+   Sized for a narrow Word pane (~320-400px). Light and dark both supported,
+   because Word carries an Office theme the pane should not fight. */
+
+:root {
+  --bg: #ffffff;
+  --bg-sunken: #f6f7f9;
+  --fg: #1b1b1f;
+  --fg-quiet: #5b5f66;
+  --border: #d8dbe0;
+  --accent: #2f5bea;
+  --accent-fg: #ffffff;
+
+  --gap-bg: #fff8e6;
+  --gap-border: #e0a800;
+  --gap-fg: #6b4e00;
+  --gap-strong: #8a5a00;
+
+  --danger: #b3261e;
+  --ok: #1a7f45;
+
+  --radius: 6px;
+  --pad: 12px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1f1f23;
+    --bg-sunken: #2a2a30;
+    --fg: #eceef2;
+    --fg-quiet: #a4a9b3;
+    --border: #3c3f47;
+    --accent: #7d9bff;
+    --accent-fg: #10131a;
+
+    --gap-bg: #3a2f12;
+    --gap-border: #e0a800;
+    --gap-fg: #ffe7ad;
+    --gap-strong: #ffd479;
+
+    --danger: #ff9c94;
+    --ok: #6bd39a;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 13px/1.5 "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* ---------------------------------------------------------------- header */
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px var(--pad);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  z-index: 5;
+}
+
+.brand { display: flex; align-items: center; gap: 8px; }
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 26px; height: 26px;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: var(--accent-fg);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
+.app-header h1 { font-size: 15px; margin: 0; font-weight: 600; }
+
+.meter {
+  font-size: 11px;
+  color: var(--fg-quiet);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* ---------------------------------------------------------------- banner */
+
+.banner {
+  margin: 0;
+  padding: 10px var(--pad);
+  font-size: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.banner.error { background: #fdecea; color: #7a1c17; }
+.banner.info  { background: var(--bg-sunken); color: var(--fg-quiet); }
+@media (prefers-color-scheme: dark) {
+  .banner.error { background: #4a1f1c; color: #ffc9c4; }
+}
+
+/* ----------------------------------------------------------------- steps */
+
+main { padding: var(--pad); display: flex; flex-direction: column; gap: 16px; }
+
+.step {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--pad);
+  background: var(--bg);
+}
+
+.step h2 {
+  font-size: 13px;
+  margin: 0 0 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.step-num {
+  display: grid;
+  place-items: center;
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  background: var(--bg-sunken);
+  border: 1px solid var(--border);
+  font-size: 10px;
+  color: var(--fg-quiet);
+  flex: none;
+}
+
+.hint { margin: 0 0 10px; font-size: 11.5px; color: var(--fg-quiet); }
+.hint-quiet { margin-top: 8px; margin-bottom: 0; font-size: 11px; }
+
+textarea {
+  width: 100%;
+  font: 12px/1.45 ui-monospace, "Cascadia Mono", Consolas, monospace;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-sunken);
+  color: var(--fg);
+  resize: vertical;
+}
+textarea:focus-visible, .btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.row { display: flex; align-items: center; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+.row-actions { margin-top: 12px; }
+
+/* --------------------------------------------------------------- buttons */
+
+.btn {
+  font: inherit;
+  font-weight: 600;
+  padding: 7px 13px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--bg-sunken);
+  color: var(--fg);
+  cursor: pointer;
+}
+.btn:hover:not(:disabled) { border-color: var(--accent); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+
+.btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+.btn-ghost { background: transparent; }
+
+/* A proposal with unfilled gaps should not be accepted on autopilot. */
+.btn-primary.has-gaps {
+  background: var(--gap-bg);
+  border-color: var(--gap-border);
+  color: var(--gap-strong);
+}
+
+/* ---------------------------------------------------------------- record */
+
+.badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .4px;
+  text-transform: uppercase;
+  padding: 3px 7px;
+  border-radius: 99px;
+  background: var(--bg-sunken);
+  border: 1px solid var(--border);
+  color: var(--fg-quiet);
+}
+
+.record-preview {
+  margin-top: 10px;
+  max-height: 190px;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.record-preview table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.record-preview td { padding: 5px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.record-preview tr:last-child td { border-bottom: 0; }
+.record-preview td:first-child {
+  font-family: ui-monospace, Consolas, monospace;
+  color: var(--fg-quiet);
+  white-space: nowrap;
+  width: 40%;
+}
+
+.warnings {
+  margin-top: 8px;
+  font-size: 11.5px;
+  color: var(--gap-strong);
+  background: var(--gap-bg);
+  border: 1px solid var(--gap-border);
+  border-radius: var(--radius);
+  padding: 8px;
+}
+.warnings ul { margin: 0; padding-left: 16px; }
+
+.status { margin-top: 8px; font-size: 12px; color: var(--fg-quiet); }
+.status.error { color: var(--danger); }
+.status.ok { color: var(--ok); }
+
+.plan {
+  margin-top: 10px;
+  font-size: 11.5px;
+  color: var(--fg-quiet);
+  background: var(--bg-sunken);
+  border-radius: var(--radius);
+  padding: 8px;
+}
+.plan strong { color: var(--fg); }
+
+/* --------------------------------------------------------------- changes */
+
+.changes { display: flex; flex-direction: column; gap: 8px; }
+
+.change {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  font-size: 11.5px;
+}
+.change-head {
+  padding: 6px 8px;
+  background: var(--bg-sunken);
+  display: flex;
+  gap: 6px;
+  align-items: baseline;
+}
+.change-op {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--fg-quiet);
+}
+.change-why { color: var(--fg); }
+.change-diff { display: grid; grid-template-columns: 1fr; }
+.diff-side { padding: 6px 8px; border-top: 1px solid var(--border); }
+.diff-old { background: #fdecea; color: #7a1c17; }
+.diff-new { background: #e8f5ec; color: #14532d; }
+@media (prefers-color-scheme: dark) {
+  .diff-old { background: #4a1f1c; color: #ffc9c4; }
+  .diff-new { background: #17351f; color: #b6e8c6; }
+}
+
+.preview { margin-top: 10px; }
+.preview summary { cursor: pointer; font-size: 12px; color: var(--fg-quiet); }
+.preview-body {
+  margin-top: 8px;
+  max-height: 320px;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px;
+  background: #fff;
+  color: #111;
+  font-size: 11px;
+}
+
+/* ------------------------------------------------------------------ gaps */
+/* Deliberately loud. A gap that blends into the page is a gap nobody acts on. */
+
+.gaps-section { border-color: var(--gap-border); border-width: 2px; }
+
+.gaps {
+  border-radius: var(--radius);
+  padding: 10px;
+  background: var(--gap-bg);
+  border: 1px solid var(--gap-border);
+}
+
+.gaps-empty { background: var(--bg-sunken); border-color: var(--border); }
+.gaps-none { margin: 0; font-size: 11.5px; color: var(--fg-quiet); }
+.gaps-clear { margin: 0; font-size: 12px; color: var(--ok); font-weight: 600; }
+
+.gaps-count {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gap-strong);
+}
+
+.gap-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+
+.gap-item {
+  background: var(--bg);
+  border: 1px solid var(--gap-border);
+  border-left-width: 3px;
+  border-radius: 4px;
+  padding: 6px 8px;
+}
+
+.gap-field {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--fg);
+  display: block;
+}
+.gap-reason { font-size: 11px; color: var(--fg-quiet); display: block; margin-top: 2px; }
+.gap-context {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 10.5px;
+  color: var(--fg-quiet);
+  display: block;
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px dotted var(--border);
+  word-break: break-word;
+}
+
+/* A field the record ANSWERED but that did not get filled is a different,
+   more urgent problem than a field nobody supplied. */
+.gap-item.kind-fillable_but_unfilled { border-left-color: var(--danger); }
+.gap-item.kind-fillable_but_unfilled .gap-reason { color: var(--danger); font-weight: 600; }
+
+/* ---------------------------------------------------------------- footer */
+
+.app-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px var(--pad);
+  border-top: 1px solid var(--border);
+  font-size: 11px;
+  color: var(--fg-quiet);
+}
+.app-footer a { color: var(--accent); }

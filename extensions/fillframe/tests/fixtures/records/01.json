@@ -1,0 +1,11 @@
+{
+  "client_name": "Northwind Trading Ltd",
+  "client_address": "44 Harbour Road, Bristol BS1 5TY, United Kingdom",
+  "matter_ref": "NW-2026-014",
+  "practice_area": "Commercial contracts",
+  "attorney_name": "Priya Raghunathan",
+  "engagement_date": "12 March 2026",
+  "fee_rate": "GBP 385",
+  "retainer_amount": "GBP 10,000",
+  "governing_law": "England and Wales"
+}

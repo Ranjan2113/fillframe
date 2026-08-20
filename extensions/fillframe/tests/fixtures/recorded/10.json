@@ -1,0 +1,73 @@
+{
+  "id": "10",
+  "sourceFile": "10.txt",
+  "format": "freetext",
+  "recordedAt": "2026-08-20T12:37:15.833Z",
+  "record": {
+    "client_name": "Orchard Lane Veterinary Practice",
+    "matter_ref": "OLV-2026-023."
+  },
+  "filledHtml": "<div class=\"letter\" data-chunk-id=\"1c0ccb98-6d56-4c7d-a1b1-5e86201f39e5\" style=\"font-family:Georgia , serif;color:#1a1a1a;line-height:1.5\">\n<h1 style=\"font-size:20pt;text-align:center;margin-bottom:4pt\">ENGAGEMENT LETTER</h1>\n<p class=\"subtitle\" style=\"text-align:center;font-style:italic;margin-top:0\">Prepared by Halloran &amp; Vance LLP</p>\n<p class=\"dateline\" style=\"margin-top:18pt\">Dated: {engagement_date}</p>\n<table class=\"parties\" style=\"border-collapse:collapse;width:100%\">\n<tbody>\n<tr>\n<td style=\"width:30%;background-color:#f2f2f2\"><strong>Client</strong></td>\n<td>Orchard Lane Veterinary Practice</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Client address</strong></td>\n<td>{{client_address}}</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Matter reference</strong></td>\n<td>OLV-2026-023</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Practice area</strong></td>\n<td>&lt;&lt;practice_area&gt;&gt;</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Responsible attorney</strong></td>\n<td>[ATTORNEY_NAME]</td>\n</tr>\n</tbody>\n</table>\n<h2 style=\"font-size:13pt;margin-top:18pt\">1. Scope of engagement</h2>\n<p>We are pleased to represent Orchard Lane Veterinary Practice in connection with the matter referenced\n  above. This letter sets out the terms on which Halloran &amp; Vance LLP will act.</p>\n<h2 style=\"font-size:13pt\">2. Fees</h2>\n<p>Our services will be billed at {{fee_rate}} per hour, exclusive of disbursements\n  and applicable taxes.</p>\n<h2 style=\"font-size:13pt\">3. Governing law</h2>\n<p class=\"law\">The governing law of\n  this engagement has not yet been agreed and will be confirmed by separate written\n  addendum before work commences.</p>\n<h2 style=\"font-size:13pt\">4. Acceptance</h2>\n<p>Please confirm your agreement by signing and returning a copy of this letter.</p>\n<table class=\"signature\" style=\"width:100%;margin-top:24pt\">\n<tbody>\n<tr>\n<td style=\"width:50%\">Signed for the Client</td>\n<td style=\"width:50%\">Date</td>\n</tr>\n<tr>\n<td style=\"border-top:1pt solid #333\">Orchard Lane Veterinary Practice</td>\n<td style=\"border-top:1pt solid #333\">____________</td>\n</tr>\n</tbody>\n</table>\n</div>",
+  "responseText": "✅ I replaced the client name with Orchard Lane Veterinary Practice and the matter reference with OLV-2026-023., resolved the governing-law conditional to its false branch, and removed the retainer conditional block. I left the other placeholders and the unnamed blank unchanged.",
+  "gaps": [
+    {
+      "field": "attorney_name",
+      "reason": "The record does not answer this field, so it was deliberately left blank rather than guessed.",
+      "kind": "unanswered_by_record",
+      "context": "[ATTORNEY_NAME]",
+      "placeholder": "[ATTORNEY_NAME]"
+    },
+    {
+      "field": "client_address",
+      "reason": "The record does not answer this field, so it was deliberately left blank rather than guessed.",
+      "kind": "unanswered_by_record",
+      "context": "{{client_address}}",
+      "placeholder": "{{client_address}}"
+    },
+    {
+      "field": "engagement_date",
+      "reason": "The record does not answer this field, so it was deliberately left blank rather than guessed.",
+      "kind": "unanswered_by_record",
+      "context": "Dated: {engagement_date}",
+      "placeholder": "{engagement_date}"
+    },
+    {
+      "field": "fee_rate",
+      "reason": "The record does not answer this field, so it was deliberately left blank rather than guessed.",
+      "kind": "unanswered_by_record",
+      "context": "Our services will be billed at {{fee_rate}} per hour, exclusive of disbursements",
+      "placeholder": "{{fee_rate}}"
+    },
+    {
+      "field": "practice_area",
+      "reason": "The record does not answer this field, so it was deliberately left blank rather than guessed.",
+      "kind": "unanswered_by_record",
+      "context": "<<practice_area>>",
+      "placeholder": "<<practice_area>>"
+    },
+    {
+      "field": "unnamed_blank_1",
+      "reason": "A blank (12 underscores) was left unfilled. Blanks carry no field name, so no record value could be matched to it with confidence.",
+      "kind": "unanswered_by_record",
+      "context": "____________",
+      "placeholder": "____________"
+    }
+  ],
+  "checks": {
+    "gapCoverage": {
+      "ok": true,
+      "missing": []
+    },
+    "invention": {
+      "ok": true,
+      "suspicious": [],
+      "checked": 125
+    },
+    "vanishedFields": {
+      "ok": true,
+      "vanished": []
+    },
+    "unresolvedConditionals": []
+  },
+  "ok": true
+}

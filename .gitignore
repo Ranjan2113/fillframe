@@ -1,0 +1,35 @@
+# ============================================================================
+#  Secrets -- never commit these.
+#
+#  Patterns without a leading slash match at EVERY depth, so `.env` covers
+#  extensions/fillframe/.env as well as a stray one at the root.
+# ============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+!**/localhost.key
+credentials.json
+token.json
+*.credentials
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+
+# Disposable working files
+.tmp/
+*.log
+npm-debug.log*
+certs/
+
+# The task brief is internal working context, not part of the submission.
+ready build prompt.txt
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

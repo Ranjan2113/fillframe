@@ -1,0 +1,54 @@
+{
+  "id": "08",
+  "sourceFile": "08.txt",
+  "format": "freetext",
+  "recordedAt": "2026-08-20T12:32:22.987Z",
+  "record": {
+    "engagement_date": "14 August 2026",
+    "client_name": "Bramblehurst Estates Limited",
+    "client_address": "Tithe Barn, Chapel Lane, Alresford SO24 9EP",
+    "matter_ref": "BE-2026-190",
+    "practice_area": "real estate",
+    "attorney_name": "Jonathan Whitfield",
+    "fee_rate": "GBP 340 per hour",
+    "retainer_amount": "GBP 12,000 up front"
+  },
+  "filledHtml": "<div class=\"letter\" data-chunk-id=\"e6491bfd-b7ef-498c-9ec3-98482e95218f\" style=\"font-family:Georgia , serif;color:#1a1a1a;line-height:1.5\">\n<h1 style=\"font-size:20pt;text-align:center;margin-bottom:4pt\">ENGAGEMENT LETTER</h1>\n<p class=\"subtitle\" style=\"text-align:center;font-style:italic;margin-top:0\">Prepared by Halloran &amp; Vance LLP</p>\n<p class=\"dateline\" style=\"margin-top:18pt\">Dated: 14 August 2026</p>\n<table class=\"parties\" style=\"border-collapse:collapse;width:100%\">\n<tbody>\n<tr>\n<td style=\"width:30%;background-color:#f2f2f2\"><strong>Client</strong></td>\n<td>Bramblehurst Estates Limited</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Client address</strong></td>\n<td>Tithe Barn, Chapel Lane, Alresford SO24 9EP</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Matter reference</strong></td>\n<td>BE-2026-190</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Practice area</strong></td>\n<td>real estate</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Responsible attorney</strong></td>\n<td>Jonathan Whitfield</td>\n</tr>\n</tbody>\n</table>\n<h2 style=\"font-size:13pt;margin-top:18pt\">1. Scope of engagement</h2>\n<p>We are pleased to represent Bramblehurst Estates Limited in connection with the matter referenced\n  above. This letter sets out the terms on which Halloran &amp; Vance LLP will act.</p>\n<h2 style=\"font-size:13pt\">2. Fees</h2>\n<p>Our services will be billed at GBP 340 per hour per hour, exclusive of disbursements\n  and applicable taxes.</p>\n<p class=\"retainer\" style=\"background-color:#fff8e1;padding:8pt;border-left:3pt solid #e0a800\">\n    An initial retainer of GBP 12,000 up front is payable on execution of this letter.\n    The retainer will be held in our client trust account and applied against invoices as\n    they are rendered.\n  </p>\n<h2 style=\"font-size:13pt\">3. Governing law</h2>\n<p class=\"law\">The governing law of\n  this engagement has not yet been agreed and will be confirmed by separate written\n  addendum before work commences.</p>\n<h2 style=\"font-size:13pt\">4. Acceptance</h2>\n<p>Please confirm your agreement by signing and returning a copy of this letter.</p>\n<table class=\"signature\" style=\"width:100%;margin-top:24pt\">\n<tbody>\n<tr>\n<td style=\"width:50%\">Signed for the Client</td>\n<td style=\"width:50%\">Date</td>\n</tr>\n<tr>\n<td style=\"border-top:1pt solid #333\">Bramblehurst Estates Limited</td>\n<td style=\"border-top:1pt solid #333\">____________</td>\n</tr>\n</tbody>\n</table>\n</div>",
+  "responseText": "✅ I filled the placeholders and resolved the conditional while preserving the document's existing structure.\n\n```json\n{\n  \"filled_html\": \"ENGAGEMENT LETTER\\nPrepared by Halloran & Vance LLP\\nDated: 14 August 2026\\nClient Bramblehurst Estates Limited\\nClient address Tithe Barn, Chapel Lane, Alresford SO24 9EP\\nMatter reference BE-2026-190\\nPractice area real estate\\nResponsible attorney Jonathan Whitfield\\n\\n1. Scope of engagement\\nWe are pleased to represent Bramblehurst Estates Limited in connection with the matter referenced above. This letter sets out the terms on which Halloran & Vance LLP will act.\\n\\n2. Fees\\nOur services will be billed at GBP 340 per hour per hour, exclusive of disbursements and applicable taxes. An initial retainer of GBP 12,000 up front is payable on execution of this letter. The retainer will be held in our client trust account and applied against invoices as they are rendered.\\n\\n3. Governing law\\nThe governing law of this engagement has not yet been agreed and will be confirmed by separate written addendum before work commences.\\n\\n4. Acceptance\\nPlease confirm your agreement by signing and returning a copy of this letter. Signed for the Client Date Bramblehurst Estates Limited ____________\",\n  \"gaps\": [\n    {\"field\": \"governing_law\", \"reason\": \"No governing-law value was provided in the record; the conditional resolved to its false branch.\"},\n    {\"field\": \"underscore_blank\", \"reason\": \"The bare underscore line has no field name, so it was left unchanged.\"}\n  ]\n}\n```",
+  "gaps": [
+    {
+      "field": "unnamed_blank_1",
+      "reason": "A blank (12 underscores) was left unfilled. Blanks carry no field name, so no record value could be matched to it with confidence.",
+      "kind": "unanswered_by_record",
+      "context": "____________",
+      "placeholder": "____________"
+    },
+    {
+      "field": "governing_law",
+      "reason": "No governing-law value was provided in the record; the conditional resolved to its false branch.",
+      "kind": "model_reported"
+    },
+    {
+      "field": "underscore_blank",
+      "reason": "The bare underscore line has no field name, so it was left unchanged.",
+      "kind": "model_reported"
+    }
+  ],
+  "checks": {
+    "gapCoverage": {
+      "ok": true,
+      "missing": []
+    },
+    "invention": {
+      "ok": true,
+      "suspicious": [],
+      "checked": 163
+    },
+    "vanishedFields": {
+      "ok": true,
+      "vanished": []
+    },
+    "unresolvedConditionals": []
+  },
+  "ok": true
+}

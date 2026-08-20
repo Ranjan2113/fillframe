@@ -1,0 +1,57 @@
+{
+  "id": "07",
+  "sourceFile": "07.csv",
+  "format": "csv",
+  "recordedAt": "2026-08-20T12:21:54.622Z",
+  "record": {
+    "client_name": "Halden Maritime AS",
+    "matter_ref": "HM-2026-076",
+    "practice_area": "Shipping and admiralty",
+    "engagement_date": "21 July 2026",
+    "fee_rate": "NOK 4,200",
+    "retainer_amount": "NOK 150,000",
+    "governing_law": "the Kingdom of Norway"
+  },
+  "filledHtml": "<div class=\"letter\" data-chunk-id=\"b76c83d7-4e68-4573-8401-000cb881b8e7\" style=\"font-family:Georgia , serif;color:#1a1a1a;line-height:1.5\">\n<h1 style=\"font-size:20pt;text-align:center;margin-bottom:4pt\">ENGAGEMENT LETTER</h1>\n<p class=\"subtitle\" style=\"text-align:center;font-style:italic;margin-top:0\">Prepared by Halloran &amp; Vance LLP</p>\n<p class=\"dateline\" style=\"margin-top:18pt\">Dated: 21 July 2026</p>\n<table class=\"parties\" style=\"border-collapse:collapse;width:100%\">\n<tbody>\n<tr>\n<td style=\"width:30%;background-color:#f2f2f2\"><strong>Client</strong></td>\n<td>Halden Maritime AS</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Client address</strong></td>\n<td>{{client_address}}</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Matter reference</strong></td>\n<td>HM-2026-076</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Practice area</strong></td>\n<td>Shipping and admiralty</td>\n</tr>\n<tr>\n<td style=\"background-color:#f2f2f2\"><strong>Responsible attorney</strong></td>\n<td>[ATTORNEY_NAME]</td>\n</tr>\n</tbody>\n</table>\n<h2 style=\"font-size:13pt;margin-top:18pt\">1. Scope of engagement</h2>\n<p>We are pleased to represent Halden Maritime AS in connection with the matter referenced\n  above. This letter sets out the terms on which Halloran &amp; Vance LLP will act.</p>\n<h2 style=\"font-size:13pt\">2. Fees</h2>\n<p>Our services will be billed at NOK 4,200 per hour, exclusive of disbursements\n  and applicable taxes.</p>\n<p class=\"retainer\" style=\"background-color:#fff8e1;padding:8pt;border-left:3pt solid #e0a800\">\n    An initial retainer of NOK 150,000 is payable on execution of this letter.\n    The retainer will be held in our client trust account and applied against invoices as\n    they are rendered.\n  </p>\n<h2 style=\"font-size:13pt\">3. Governing law</h2>\n<p class=\"law\">This engagement is governed by the laws of the Kingdom of Norway,\n  and the parties submit to the exclusive jurisdiction of its courts.</p>\n<h2 style=\"font-size:13pt\">4. Acceptance</h2>\n<p>Please confirm your agreement by signing and returning a copy of this letter.</p>\n<table class=\"signature\" style=\"width:100%;margin-top:24pt\">\n<tbody>\n<tr>\n<td style=\"width:50%\">Signed for the Client</td>\n<td style=\"width:50%\">Date</td>\n</tr>\n<tr>\n<td style=\"border-top:1pt solid #333\">Halden Maritime AS</td>\n<td style=\"border-top:1pt solid #333\">____________</td>\n</tr>\n</tbody>\n</table>\n</div>",
+  "responseText": "✅ I completed the in-place placeholder replacement and resolved the conditionals. The remaining gaps were left unchanged exactly as requested.",
+  "gaps": [
+    {
+      "field": "attorney_name",
+      "reason": "The record does not answer this field, so it was deliberately left blank rather than guessed.",
+      "kind": "unanswered_by_record",
+      "context": "[ATTORNEY_NAME]",
+      "placeholder": "[ATTORNEY_NAME]"
+    },
+    {
+      "field": "client_address",
+      "reason": "The record does not answer this field, so it was deliberately left blank rather than guessed.",
+      "kind": "unanswered_by_record",
+      "context": "{{client_address}}",
+      "placeholder": "{{client_address}}"
+    },
+    {
+      "field": "unnamed_blank_1",
+      "reason": "A blank (12 underscores) was left unfilled. Blanks carry no field name, so no record value could be matched to it with confidence.",
+      "kind": "unanswered_by_record",
+      "context": "____________",
+      "placeholder": "____________"
+    }
+  ],
+  "checks": {
+    "gapCoverage": {
+      "ok": true,
+      "missing": []
+    },
+    "invention": {
+      "ok": true,
+      "suspicious": [],
+      "checked": 156
+    },
+    "vanishedFields": {
+      "ok": true,
+      "vanished": []
+    },
+    "unresolvedConditionals": []
+  },
+  "ok": true
+}

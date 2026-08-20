@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FillFrame</title>
+  <link rel="stylesheet" href="taskpane.css" />
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">FF</span>
+      <h1>FillFrame</h1>
+    </div>
+    <div id="meter" class="meter" title="SuperDocs operations remaining this month">--</div>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <main>
+    <!-- Step 1 ------------------------------------------------------------ -->
+    <section class="step" aria-labelledby="step1-title">
+      <h2 id="step1-title"><span class="step-num">1</span> Paste a record</h2>
+      <p class="hint">JSON, a two-line CSV row, or free text such as a form or an email.
+        The format is detected for you.</p>
+
+      <textarea id="record-input" rows="7" spellcheck="false"
+        placeholder='{"client_name": "Northwind Trading Ltd", "matter_ref": "NW-2026-014"}'></textarea>
+
+      <div class="row">
+        <button id="parse-btn" class="btn btn-secondary">Read record</button>
+        <span id="format-badge" class="badge" hidden></span>
+      </div>
+
+      <div id="record-preview" class="record-preview" hidden>
+        <table id="record-table"><tbody></tbody></table>
+      </div>
+      <div id="parse-warnings" class="warnings" hidden></div>
+    </section>
+
+    <!-- Step 2 ------------------------------------------------------------ -->
+    <section class="step" aria-labelledby="step2-title">
+      <h2 id="step2-title"><span class="step-num">2</span> Fill the open document</h2>
+      <p class="hint">Reads the document currently open in Word. Nothing is written
+        until you accept the proposal.</p>
+      <button id="fill-btn" class="btn btn-primary" disabled>Fill template</button>
+      <div id="fill-status" class="status" hidden></div>
+      <div id="plan-summary" class="plan" hidden></div>
+    </section>
+
+    <!-- Step 3 ------------------------------------------------------------ -->
+    <section class="step" id="review-section" aria-labelledby="step3-title" hidden>
+      <h2 id="step3-title"><span class="step-num">3</span> Review before applying</h2>
+      <p class="hint">Your document has <strong>not</strong> been changed yet.</p>
+
+      <div id="changes-list" class="changes"></div>
+
+      <details id="preview-details" class="preview">
+        <summary>Preview the filled document</summary>
+        <div id="preview-body" class="preview-body"></div>
+      </details>
+
+      <div class="row row-actions">
+        <button id="accept-btn" class="btn btn-primary">Accept and insert</button>
+        <button id="reject-btn" class="btn btn-ghost">Reject</button>
+      </div>
+      <p class="hint hint-quiet">Rejecting costs nothing -- denied changes are not billed.</p>
+    </section>
+
+    <!-- Gaps: always present, never collapsed away --------------------------->
+    <section class="step gaps-section" aria-labelledby="gaps-title">
+      <h2 id="gaps-title"><span class="step-num">!</span> Gaps</h2>
+      <div id="gaps-panel" class="gaps gaps-empty">
+        <p class="gaps-none">No fill has run yet. Every field the record cannot answer
+          will be listed here.</p>
+      </div>
+    </section>
+
+    <!-- Step 4 ------------------------------------------------------------ -->
+    <section class="step" id="export-section" aria-labelledby="step4-title" hidden>
+      <h2 id="step4-title"><span class="step-num">4</span> Export</h2>
+      <div class="row">
+        <button id="download-btn" class="btn btn-secondary">Download .docx</button>
+      </div>
+      <div id="export-status" class="status" hidden></div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <span id="mode-label">--</span>
+    <a href="#" id="health-link">check connection</a>
+  </footer>
+
+  <script type="module" src="taskpane.js"></script>
+</body>
+</html>

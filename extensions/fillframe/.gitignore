@@ -1,0 +1,10 @@
+# Kept alongside the root .gitignore so this folder stays self-contained:
+# if extensions/fillframe/ is copied into another repo, its secrets are still
+# ignored even if that repo's root .gitignore says nothing about them.
+.env
+.env.*
+!.env.example
+node_modules/
+.tmp/
+*.log
+certs/

@@ -1,0 +1,25 @@
+{
+  "name": "fillframe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Word task-pane add-in that fills a house template from a pasted record, on SuperDocs, without ever inventing a value.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node server/index.js",
+    "start": "node server/index.js",
+    "smoke": "node scripts/smoke.js",
+    "sideload": "node scripts/sideload-folder.js",
+    "make:template": "node scripts/make-template-docx.js",
+    "test": "node --test \"tests/*.test.js\"",
+    "test:record": "node scripts/record-fixtures.js",
+    "check:secrets": "node scripts/check-secrets.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-html-parser": "^6.1.13"
+  }
+}
